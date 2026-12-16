@@ -10,7 +10,7 @@
 
 <p align="center">
   <a href="https://github.com/mrpramodkohli96-code/echs-claim-tracker/releases/latest">
-    <img src="https://img.shields.io/badge/Download-APK%20v1.1.3-10B981?style=for-the-badge&logo=android" alt="Download APK" />
+    <img src="https://img.shields.io/badge/Download-APK%20v1.1.4-10B981?style=for-the-badge&logo=android" alt="Download APK" />
   </a>
   <img src="https://img.shields.io/badge/Kotlin-Compose-4C4ECD?style=for-the-badge&logo=kotlin" alt="Kotlin Compose" />
   <img src="https://img.shields.io/badge/Material%203-Expressive-FF8C24?style=for-the-badge" alt="Material 3 Expressive" />
@@ -20,8 +20,10 @@
 
 ## Download APK
 
-- **Latest Release (`v1.1.3`):** [Download ECHS-v1.1.3-debug.apk](https://github.com/mrpramodkohli96-code/echs-claim-tracker/releases/latest/download/ECHS-v1.1.3-debug.apk)
+- **Latest Release (`v1.1.4`):** [Download ECHS-v1.1.4-debug.apk](https://github.com/mrpramodkohli96-code/echs-claim-tracker/releases/latest/download/ECHS-v1.1.4-debug.apk)
 - **All Releases:** [GitHub Releases](https://github.com/mrpramodkohli96-code/echs-claim-tracker/releases)
+
+Created by **Pramod Kumar Kohli (Ronnie)**.
 
 ---
 
