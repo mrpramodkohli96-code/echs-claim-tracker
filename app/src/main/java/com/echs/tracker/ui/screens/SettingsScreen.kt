@@ -133,7 +133,7 @@ fun SettingsScreen(
                         style = MaterialTheme.typography.headlineLargeEmphasized
                     )
                     Text(
-                        text = "ECHS v${BuildConfig.VERSION_NAME} · Service No ${profile.serviceNumber} · ${claims.size} claim(s)",
+                        text = "ECHS v${BuildConfig.VERSION_NAME} (Build ${BuildConfig.VERSION_CODE}) · Created by Pramod Kumar Kohli (Ronnie)",
                         style = MaterialTheme.typography.bodySmall,
                         color = cs.onSurfaceVariant
                     )
