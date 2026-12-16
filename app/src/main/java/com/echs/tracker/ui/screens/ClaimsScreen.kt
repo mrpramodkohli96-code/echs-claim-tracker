@@ -59,6 +59,7 @@ import androidx.compose.ui.text.input.ImeAction
 import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
+import com.echs.tracker.BuildConfig
 import com.echs.tracker.R
 import com.echs.tracker.model.ClaimCategory
 import com.echs.tracker.model.ClaimFilter
@@ -408,6 +409,26 @@ fun ClaimsScreen(
                             }
                         )
                     }
+                }
+            }
+
+            item(key = "app_footer") {
+                Column(
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .padding(top = 8.dp, bottom = 6.dp),
+                    horizontalAlignment = Alignment.CenterHorizontally
+                ) {
+                    Text(
+                        text = "ECHS v${BuildConfig.VERSION_NAME} (Build ${BuildConfig.VERSION_CODE})",
+                        style = MaterialTheme.typography.labelSmall,
+                        color = cs.onSurfaceVariant
+                    )
+                    Text(
+                        text = "Created by Pramod Kumar Kohli (Ronnie)",
+                        style = MaterialTheme.typography.labelSmall,
+                        color = cs.onSurfaceVariant.copy(alpha = 0.85f)
+                    )
                 }
             }
         }
